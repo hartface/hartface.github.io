@@ -1,6 +1,7 @@
 import { GithubIcon } from "@/components/icons/github";
 import { EmailIcon } from "@/components/icons/email";
-import { XIcon } from "@/components/icons/x";
+import { BlenderIcon } from "@/components/icons/blender";
+import { SteamIcon } from "@/components/icons/steam";
 import type React from "react";
 
 export type Image = {
@@ -40,7 +41,7 @@ export type SiteConfig = {
 export const CONFIG: SiteConfig = {
 	meta: {
 		title: "Hartface",
-		description: "This is my portfolio.",
+		description: "This is my corner of the internet.",
 		image: {
 			src: "/pfp.jpg",
 			alt: "Hartface",
@@ -48,19 +49,23 @@ export const CONFIG: SiteConfig = {
 	},
 	name: "Hartface",
 	headshot: "/pfp.jpg",
-	title: "Add-on Developer & Aspiring Technical Artist",
-	description: `I'm Hartface, an add-on developer and aspiring technical artist.
-	I enjoy helping others and this is the home to my work and some things I write.`,
+	title: "Add-on developer & a programmer",
+	description: `Blender add-on developer, trusted by thousands of Blender users. Welcome to my little corner of the internet.`,
 	socials: [
 		{
-			platform: "X",
-			link: "https://x.com/hartfacedev",
-			icon: <XIcon />,
+			platform: "Blender",
+			link: "https://extensions.blender.org/author/79342/",
+			icon: <BlenderIcon />,
 		},
 		{
 			platform: "GitHub",
 			link: "https://github.com/hartface",
 			icon: <GithubIcon />,
+		},
+		{
+			platform: "Steam",
+			link: "https://steamcommunity.com/id/hartface/",
+			icon: <SteamIcon />,
 		},
 		{
 			platform: "Email",
@@ -75,24 +80,9 @@ export const CONFIG: SiteConfig = {
 			href: "/posts",
 		},
 		{
-			title: "Projects",
-			page: "projects",
-			href: "/posts/projects",
+			title: "Changelog",
+			page: "changelog",
+			href: "/posts/changelog",
 		},
-		{
-			title: "Add-ons",
-			page: "add-ons",
-			href: "/posts/add-ons",
-		},
-		{
-			title: "Blog",
-			page: "blog",
-			href: "/posts/blog",
-		},
-		{
-			title: "Other",
-			page: "other",
-			href: "/posts/other",
-		}
 	]
 };
