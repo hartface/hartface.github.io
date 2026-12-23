@@ -17,7 +17,7 @@ const featuredChangelog = posts.filter(
 <BaseLayout description={CONFIG.meta.description}>
   <Header />
   <div class="flex flex-col space-y-6 md:space-y-12 pb-8 pt-4">
-    <div class="flex flex-col md:px-6 animate-slide-from-down-and-fade-2">
+    <div class="flex flex-col md:px-6">
       <div class="flex flex-col space-y-2">
         <span class="text-neutral-300/80 leading-6">
           {CONFIG.description}
@@ -27,9 +27,9 @@ const featuredChangelog = posts.filter(
 
     <div class="flex flex-col space-y-6 md:space-y-12">
 
-      <div class="flex flex-col space-y-4 animate-slide-from-down-and-fade-4">
+      <div class="flex flex-col space-y-4">
         <div class="flex flex-col space-y-2">
-          <span class="font-semibold md:px-6">Changelog</span>
+          <span class="font-semibold md:px-6">Changelogs</span>
           <div class="flex flex-col space-y-8 md:space-y-1 md:px-2">
             {
               featuredChangelog
@@ -45,7 +45,7 @@ const featuredChangelog = posts.filter(
                 .slice(0, 3)
                 .map((post) => (
                   <a
-                    href={`/posts/${post.slug}`}
+                    href={`/changelogs/${post.slug}`}
                     class="flex flex-row justify-between space-x-2 items-start md:items-center duration-300 md:hover:bg-hoverBackground md:px-4 md:py-3 rounded-lg cursor-pointer"
                   >
                     <span class="text-secondaryDark">{post.data.title}</span>
@@ -59,7 +59,7 @@ const featuredChangelog = posts.filter(
           </div>
         </div>
         <a
-          href="/posts/changelog"
+          href="/changelogs/"
           class="flex flex-row space-x-2 items-center md:px-6 group cursor-pointer justify-end"
         >
           <span

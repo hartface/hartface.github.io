@@ -77,12 +77,12 @@ export const CONFIG: SiteConfig = {
 		{
 			title: "All",
 			page: undefined,
-			href: "/posts",
+			href: "/changelogs",
 		},
 		{
 			title: "Changelog",
 			page: "changelog",
-			href: "/posts/changelog",
+			href: "/changelogs",
 		},
 	]
 };
