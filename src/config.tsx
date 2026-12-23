@@ -1,7 +1,6 @@
 import { GithubIcon } from "@/components/icons/github";
 import { EmailIcon } from "@/components/icons/email";
 import { BlenderIcon } from "@/components/icons/blender";
-import { SteamIcon } from "@/components/icons/steam";
 import type React from "react";
 
 export type Image = {
@@ -61,11 +60,6 @@ export const CONFIG: SiteConfig = {
 			platform: "GitHub",
 			link: "https://github.com/hartface",
 			icon: <GithubIcon />,
-		},
-		{
-			platform: "Steam",
-			link: "https://steamcommunity.com/id/hartface/",
-			icon: <SteamIcon />,
 		},
 		{
 			platform: "Email",
